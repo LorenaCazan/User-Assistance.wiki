@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Title](#Title)
+2. [Subtitle](#Subtitle)
+
 # Title
 ## Subtitle
 Here is my documentation.
